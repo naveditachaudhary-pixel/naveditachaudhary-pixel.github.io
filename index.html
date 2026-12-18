@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Navedita Chaudhary Portfolio</title>
-<meta name="description" content="Navedita Chaudhary: AI and data product builder. MS Information Systems, University of Cincinnati.">
+<meta name="description" content="Navedita Chaudhary builds AI tools that check with a person before doing anything risky, and helps teams actually use them.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Navedita Chaudhary: Building AI that people can trust">
-<meta property="og:description" content="Product and data analyst who builds AI products. Cosignal, MLOps, RAG and more.">
+<meta property="og:description" content="Cosignal, Campus Coverage Copilot and other AI, data and web projects, most with live demos.">
 <meta property="og:url" content="https://naveditachaudhary-pixel.github.io/">
 <meta property="og:image" content="https://naveditachaudhary-pixel.github.io/og.png">
 <meta property="og:image:width" content="1200">
@@ -345,7 +345,7 @@ body.quick .quick-note { display: block; }
     <div>
       <div class="label"><span id="greet">Hello from Cincinnati</span> · AI · Data · Product</div>
       <h1>Building AI that people can <em>trust.</em></h1>
-      <p><strong>I'm Navedita</strong>, a Product Analyst at Ascendum and an MS Information Systems student at the University of Cincinnati. I work where AI, data and product meet, from AI agent governance to MLOps and cloud analytics.</p>
+      <p><strong>I'm Navedita.</strong> I build AI tools, and then I do the part that usually gets skipped: getting real people to use them. I just finished my MS in Information Systems at the University of Cincinnati. Before that I spent seven months at Ascendum, a software company here in Cincinnati.</p>
       <div class="links">
         <a class="u" href="#work">Selected work</a>
         <a class="u" data-link="resume" href="#">Resume</a>
@@ -370,7 +370,7 @@ body.quick .quick-note { display: block; }
       <h2>An agent wants to show you my work.</h2>
       <dl class="mono">
         <div><dt>agent</dt><dd>portfolio-agent</dd></div>
-        <div><dt>action</dt><dd>open 15 projects</dd></div>
+        <div><dt>action</dt><dd>open 16 projects</dd></div>
         <div><dt>policy</dt><dd>needs a human co-sign</dd></div>
         <div><dt>reviewer</dt><dd>you</dd></div>
       </dl>
@@ -384,7 +384,7 @@ body.quick .quick-note { display: block; }
   </div>
   <div class="wrap statwrap">
     <div class="stats">
-      <div class="stat"><b>15</b><span>projects built across AI, ML, data and web</span></div>
+      <div class="stat"><b>16</b><span>projects built across AI, ML, data and web</span></div>
       <div class="stat"><b>170</b><span>retail customers mapped in a bank migration</span></div>
       <div class="stat"><b>2nd</b><span>place at the Nucor Hackathon</span></div>
       <div class="stat"><b>3+</b><span>years across cloud, data and product</span></div>
@@ -433,7 +433,7 @@ body.quick .quick-note { display: block; }
 <section id="work">
   <div class="wrap">
     <div class="head"><div class="label">Selected work</div><h2>Projects</h2></div>
-    <p class="quick-note">30-second view: my three strongest projects. Turn it off in the top bar to see all 15.</p>
+    <p class="quick-note">Short on time? These are the four I'd show you first. Turn this off in the top bar to see all 16.</p>
     <div class="filters q-hide" role="group" aria-label="Filter projects by category" id="filters"></div>
     <ul class="list" id="list"></ul>
   </div>
@@ -460,11 +460,11 @@ body.quick .quick-note { display: block; }
     <div class="head"><div class="label">Career</div><h2>Experience</h2></div>
     <ul class="rows">
       <li class="row">
-        <div class="when">May 2026 – Present</div>
+        <div class="when">May – Nov 2026</div>
         <div>
           <h3>Product Analyst Intern</h3>
           <div class="org">Ascendum Solutions · Cincinnati, OH</div>
-          <p>I partner with product, engineering and executive teams on requirements and roadmap for an enterprise agent-to-agent (A2A) SaaS platform. I build AI agents on Google Cloud and track adoption and agent telemetry in Power BI dashboards on SQL and Databricks. I also built bidirectional field mappings for 170 retail customers in a bank's lockbox migration.</p>
+          <p>I worked with product, engineering and leadership on a platform where AI agents pass work to each other. I built agents on Google Cloud that handled competitive research, technical docs and root-cause analysis, then a Power BI dashboard (SQL and Databricks underneath) to see whether people were actually using them. I also helped build an internal portal on React and Azure that replaced a huge consultant spreadsheet, and I mapped the data for 170 customers in a bank's lockbox migration so nothing got lost between the old system and the new one.</p>
         </div>
       </li>
       <li class="row">
@@ -494,7 +494,7 @@ body.quick .quick-note { display: block; }
       <li class="row">
         <div class="when">Education</div>
         <div>
-          <h3>MS Information Systems</h3>
+          <h3>MS Information Systems, 2026</h3>
           <div class="org">Lindner College of Business, University of Cincinnati</div>
           <p>Focus on data analysis and AI, with coursework in machine learning systems, data mining and cybersecurity. Member of the Apex Analytics student consulting team. Earlier: BA in Technology, University of Delhi (2023).</p>
         </div>
@@ -532,7 +532,7 @@ body.quick .quick-note { display: block; }
   <div class="wrap">
     <div class="label">Contact</div>
     <h2>Let's build something <em>worth trusting.</em></h2>
-    <p>Open to roles in AI product, data analytics and cloud.</p>
+    <p>I'm looking for forward deployed engineering roles, and I'm open to AI product and data work too.</p>
     <a class="email u" data-link="email" href="#"></a>
     <div class="links">
       <a class="u" data-link="linkedin" href="#">LinkedIn</a>
@@ -585,6 +585,9 @@ const PROJECTS = [
   { cat: "AI", title: "Cosignal", repo: "cosignal",
     desc: "Human-in-the-loop approvals, policy enforcement and audit trails for AI agents that perform financial actions.",
     tags: ["AI agents", "Governance", "Audit trail"] },
+  { cat: "AI", title: "Campus Coverage Copilot", repo: "campus-coverage-copilot",
+    desc: "Ask it where cell coverage is weak and it suggests a fix: add a site, move one, or change the power. It works out what would happen using coverage maps I made with NVIDIA's Sionna ray tracer on a 3D model of a city. Small tweaks go through on their own; anything bigger waits for a person to say yes, and every step is logged. In the demo, one new site takes the weakest area from 21% to 89% coverage. I built it after joining the NVIDIA 6G Developer Program.",
+    tags: ["NVIDIA Sionna RT", "Python", "Streamlit", "AI agents", "Audit trail"] },
   { cat: "AI", title: "RAG From Scratch", repo: "rag-from-scratch",
     desc: "A RAG system built from scratch: document ingestion, local embeddings, vector search with FAISS or Chroma, and LoRA fine-tuning.",
     tags: ["LangChain", "FAISS", "Chroma", "LoRA"] },
@@ -652,18 +655,20 @@ const CATS = { All: "All", AI: "AI", ML: "Machine learning", Data: "Data", Produ
 
 const SKILLS = [
   ["Languages", "Python, SQL, C#, Java, JavaScript, TypeScript"],
-  ["AI & ML", "Scikit-learn, XGBoost, RAG, LLMs, LangChain, Ollama, MLflow, SHAP, vector databases, Orange, NVIDIA RAPIDS"],
+  ["AI & ML", "Scikit-learn, XGBoost, RAG, LLMs, LangChain, Ollama, MLflow, SHAP, vector databases, Orange, NVIDIA RAPIDS, NVIDIA Sionna RT"],
   ["Cloud & data", "Google Cloud, BigQuery, BigQuery ML, Azure, Databricks, Pandas, Power BI, Excel"],
-  ["Web", "ASP.NET Core, Razor Pages, React, HTML, CSS, Bootstrap"],
+  ["Web & APIs", "FastAPI, ASP.NET Core, Razor Pages, React, Azure Functions, HTML, CSS, Bootstrap"],
   ["Product & Agile", "PMP® certified, Jira, sprint planning, backlog grooming, scope definition"],
-  ["Tools", "Git, GitHub, GitHub Actions, Salesforce, Visual Studio, VS Code, Streamlit"],
-  ["Domains", "AI product development, system migrations, cloud analytics, business intelligence"]
+  ["Tools", "Git, GitHub, GitHub Actions (CI/CD), Docker, pytest, Salesforce, Visual Studio, VS Code, Streamlit"],
+  ["Domains", "AI agents and governance, system migrations, wireless network simulation, cloud analytics, business intelligence"]
 ];
 
 /* Ask about Navedita: edit the answers to sound like you. "keys" are words that trigger each answer. */
 const QA = [
   { q: "What do you work on?", keys: ["work", "job", "do you do", "role", "ascendum", "current"],
-    a: "I'm a Product Analyst at Ascendum, a Cincinnati software and digital transformation company. My work mixes data analysis and customer cloud architecture. I've worked on a bank's system migration, automated sales pipeline reporting and contributed to AI product development." },
+    a: "Until November I was a Product Analyst at Ascendum, a software company in Cincinnati. Most of my work was data analysis and cloud architecture for customers: AI agents on Google Cloud, a bank's system migration, an internal consultant portal and the weekly sales pipeline report. Right now I'm building my own projects, like Cosignal and the Campus Coverage Copilot." },
+  { q: "What is the Campus Coverage Copilot?", keys: ["coverage", "6g", "nvidia", "sionna", "telecom", "wireless", "network", "radio"],
+    a: "It's an AI helper for planning a cell network. You ask where coverage is weak, it suggests a fix, and a person has to approve anything big before it happens. The coverage maps come from NVIDIA's Sionna ray tracer. It's the same approve-first idea as Cosignal, just pointed at a radio network instead of payments." },
   { q: "What is Cosignal?", keys: ["cosignal", "agent", "approval", "audit", "featured"],
     a: "Cosignal is my own project. It puts a human approval step and a tamper-evident audit trail between AI agents and the money they move, so finance teams can let agents act without losing control. The card at the top of this page is a small version of how it works." },
   { q: "What's your tech stack?", keys: ["stack", "tech", "skills", "language", "tools", "python", "sql"],
@@ -671,9 +676,9 @@ const QA = [
   { q: "Which project are you proudest of?", keys: ["proud", "best", "favorite", "favourite", "strongest"],
     a: "Cosignal, because it tackles a real problem I see in finance: AI is a trust product. A close second is my hospital readmission MLOps pipeline, which explains every prediction with SHAP so a clinician can see why a patient was flagged." },
   { q: "What's your background?", keys: ["background", "education", "study", "degree", "school", "university", "experience", "google"],
-    a: "I'm finishing an MS in Information Systems at the University of Cincinnati's Lindner College of Business, where I was also a TA. Before that I spent two years as a Cloud Analyst at Google Operations Center in Gurugram, and I started out in marketing at Malvern Panalytical." },
+    a: "I just finished my MS in Information Systems at UC's Lindner College of Business, where I was also a TA. Before that I spent two years as a Cloud Analyst at Google Operations Center in Gurugram, and I started out in marketing at Malvern Panalytical." },
   { q: "Are you open to new roles?", keys: ["open", "hire", "hiring", "role", "available", "opportunit", "job"],
-    a: "Yes. I'm looking at roles in AI product, data analytics and cloud. The fastest way to reach me is email, listed at the bottom of this page." },
+    a: "Yes. I'm mainly looking at forward deployed engineering: building alongside a customer and sticking around until the thing actually works for them. I'm open to AI product and data roles too. Email is the quickest way to reach me. It's at the bottom of the page." },
   { q: "Where are you based?", keys: ["where", "based", "location", "live", "city", "relocat"],
     a: "Cincinnati, Ohio. The live clock in the footer shows my local time." }
 ];
@@ -683,7 +688,7 @@ const repoUrl = r => `https://github.com/${CONFIG.githubUser}/${r}`;
 
 /* ---------- Visit stats (feed the receipt in Contact) ---------- */
 const STATS = { start: new Date(), sections: new Set(), projects: new Set(), questions: 0, decision: "not signed yet", sandbox: 0 };
-const TOP = ["Cosignal", "Hospital Readmission Prediction", "RAG From Scratch"];
+const TOP = ["Cosignal", "Campus Coverage Copilot", "Consultant Management Portal", "Local AI Agent with Memory"];
 
 /* ---------- Audit log (FNV-1a hash chain, each entry seals the one before) ---------- */
 let prevHash = "00000000", entries = 0;
@@ -747,7 +752,7 @@ function decide(ok) {
   if (ok) {
     note.textContent = "Signed and logged. Taking you to the work.";
     log("you", "approved request #0001");
-    log("portfolio-agent", "opening 15 projects");
+    log("portfolio-agent", "opening 16 projects");
     setTimeout(() => document.getElementById("work").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }), 900);
   } else {
     note.textContent = "Rejected and logged. The agent stood down, but you're still free to scroll.";
